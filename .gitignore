@@ -1,0 +1,20 @@
+# Data directory (SQLite DB, LanceDB tables, uploaded PDFs)
+data/
+/data/
+
+# Python / Virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Next.js / Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Environment & Secrets
+.env
+.env.local
+.streamlit/secrets.toml
