@@ -83,3 +83,17 @@ npm run lint
 npm run typecheck
 npm run build
 ```
+
+
+
+## Copyright
+
+© 2026 Manish Reddy. All rights reserved.
+
+StudyMate is publicly available for portfolio and educational
+evaluation. The source code may not be copied, modified,
+redistributed, or commercially used without prior written
+permission from the copyright owner.
+
+For permission to use this project, please contact the author.
+
